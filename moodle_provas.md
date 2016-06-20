@@ -15,7 +15,7 @@ Estes mesmos requisitos, contudo, são aplicáveis a outros contextos distintos 
 
 A imagem abaixo apresenta uma visão geral da arquitetura do Moodle Provas. Nela, os ambientes nominados "Moodle A", "Moodle B" e "Moodle C" (doravante denominados "Moodles de origem") são implantações convencionais de Moodle utilizadas pela institução para suporte a programa de educação à distância, para apoio a cursos presenciais e, potencialmente, para outras atividades que demandem a utilização do ambiente Moodle. Por sua vez, o Moodle Provas é uma implantação de Moodle independente das demais, servindo exclusivamente para a realização de provas. A conexão entre o Moodle Provas e o Moodle de origem é feita via "Webservices".
 
-![moodle_provas1](https://gitlab.setic.ufsc.br/uploads/moodle-provas/blocks-exam_actions/465f1d0bd9/moodle_provas1.png)
+![moodle_provas1](https://github.com/UFSC/moodle-provas-blocks-exam_actions/blob/criacao-wiki/images/wiki/moodle_provas1.png)
 
 Para garantir a atenção aos requisitos acima mencionados, o acesso ao Moodle Provas por parte dos estudantes deve ser feito via um CD de Provas. Este CD (ou pendrive) contém uma distribuição do sistema operacional Linux/Ubuntu (Live CD) que implementa uma espécie de quiosque eletrônico. Desta forma, restringe-se o acesso a quaisquer recursos do computador local, assim como bloqueia-se acessos a outros endereços da Internet que não sejam referentes ao Moodle Provas.
 
@@ -34,7 +34,7 @@ Há quatro funções (com correspondentes papéis) que pessoas podem realizar no
 
 Para as duas primeiras funções, são utlizados papéis padrão do Moodle (editingteacher e student). Para as duas outras, é necessário definir papéis extras com permissões específicas para sua função. Há um script que acompanha o Moodle Provas que define estes papéis adicionais, assim como ajusta as permissões de cada papel em função do uso previsto. Estas permissões podem, contudo, ser revistas posteriormente em função de necessidade específica de cada instituição.
 
-![moodle_provas2](https://gitlab.setic.ufsc.br/uploads/moodle-provas/blocks-exam_actions/3ed1123bb4/moodle_provas2.png)
+![moodle_provas2](https://github.com/UFSC/moodle-provas-blocks-exam_actions/blob/criacao-wiki/images/wiki/moodle_provas2.png)
 
 ## Autenticação
 
