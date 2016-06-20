@@ -3,9 +3,9 @@
 # Módulos que compõem a arquitetura do Moodle Provas
 
 A arquitetura do Moodle Provas é baseada de 3 módulos:
-* [local/exam_authorization](https://gitlab.setic.ufsc.br/moodle-provas/local-exam_authorization)
-* [block/exam_actions](https://gitlab.setic.ufsc.br/moodle-provas/blocks-exam_actions)
-* [local/exam_remote](https://gitlab.setic.ufsc.br/moodle-provas/local-exam_remote)
+* [local/exam_authorization](https://github.com/UFSC/moodle-provas-local-exam_authorization)
+* [block/exam_actions](https://github.com/UFSC/moodle-provas-blocks-exam_actions)
+* [local/exam_remote](https://github.com/UFSC/moodle-provas-local-exam_remote)
 
 A imagem abaixo apresenta a relação entre eles.
 
